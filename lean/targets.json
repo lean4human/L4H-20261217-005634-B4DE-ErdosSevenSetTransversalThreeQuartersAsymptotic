@@ -9,5 +9,36 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-005634-B4DE-ErdosSevenSetTransversalThreeQuartersAsymptotic",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "e99821451c79af46d70d2ebb78f4ca9aecc08c0ea9078c02172f48a78803c20c",
+      "source": {
+        "revision": "1728353a2e046545d112b873e407c06ff6edc205",
+        "path": "README.md",
+        "sha256": "743ccb947d7ea93e3cc3269714f2db2e0e6101c9579adcf29fcf30888824729f",
+        "authors": [
+          "Paul Erdős",
+          "Dmitry G. Fon-Der-Flaass",
+          "Alexandr V. Kostochka",
+          "Zsolt Tuza"
+        ],
+        "locator": "Erdős Problems 644, first question in the main statement, about the three-quarters coefficient for seven sets.",
+        "prior_credit": "Erdős Problems attributes the question to Erdős, Fon-Der-Flaass, Kostochka, and Tuza. Fon-Der-Flaass, Kostochka, and Woodall later obtained bounds in the seven-set case."
+      },
+      "reading": {
+        "en": {
+          "statement": "For the transversal bound defined below, is it true that, as $k\\to\\infty$,\n$$\nf(k,7)=(1+o(1))\\frac{3}{4}k\\,?\n$$\nEquivalently, does $f(k,7)/k$ converge to $3/4$?",
+          "title": "Erdős Problem 644, part one — The three-quarters transversal coefficient for seven sets",
+          "value": "Fixes the proposed sharp leading coefficient for the uniform transversal bound when the local test uses seven sets."
+        },
+        "zh": {
+          "statement": "对下文定义的横截集上界，当 $k\\to\\infty$ 时，是否有\n$$\nf(k,7)=(1+o(1))\\frac{3}{4}k\\,?\n$$\n等价地，$f(k,7)/k$ 是否收敛到 $3/4$？",
+          "title": "Erdős 第 644 题第一问：七元局部条件下横截集的四分之三渐近系数",
+          "value": "把七元局部条件下统一横截集上界的首项系数精确固定为待验证的四分之三。"
+        }
+      }
+    }
+  }
 }
